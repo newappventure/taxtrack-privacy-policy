@@ -1,6 +1,6 @@
 # TaxTrack Privacy Policy
 
-Last updated: November 27, 2026
+Last updated: November 29, 2026
 
 TaxTrack is a privacy-first app for tracking state presence days. This policy explains what data TaxTrack uses and how it is handled.
 
@@ -8,7 +8,8 @@ TaxTrack is a privacy-first app for tracking state presence days. This policy ex
 TaxTrack may process:
 - Precise location (from your device) to determine which U.S. state or country you are in. TaxTrack keeps a log of these location readings on your device as evidence of where you were.
 - Dates and state presence entries generated automatically or added manually by you.
-- If you choose "Rebuild from Photos": the location and date saved with photos in your photo library. Photos themselves are never copied, uploaded or stored by TaxTrack.
+- If you choose "Rebuild from Photos": the location and date saved with photos in your photo library. "Rebuild from Photos" does not copy, upload or store the photos themselves.
+- If you attach evidence to a day: an exact copy of the photo or PDF you choose, its fingerprint, and the capture time, location and camera recorded in the file. These stay in the app's private storage on your device and are included in your device backups. A report you export lists each attached file's details for that year; the copies themselves are included only if you choose them. Nothing is sent unless you share the report. Removing an item erases the copy and its details; its fingerprint, size, day and removal time stay in the on-device log until you delete all app data.
 - App settings (for example: home state, appearance mode, custom thresholds, dashboard order).
 
 ## 2. How We Use Information
@@ -48,7 +49,7 @@ TaxTrack relies on iOS platform protections and local device storage controls. N
 You can:
 - Disable location access in iOS Settings.
 - Add/edit/delete entries in app.
-- Delete all app data, including the location reading log, from the Settings screen.
+- Delete all app data, including the location reading log and attached evidence, from the Settings screen.
 
 ## 10. Changes to This Policy
 We may update this policy from time to time. Material changes will be reflected by updating the "Last updated" date.
